@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap');
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0px;
+    font-family: "SN Pro", sans-serif;
+}
+
+header{
+    background-color: #000000;
+    height: 100px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px;
+    list-style: none;
+    color: white;
+}
+
+header nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+
+}
+
+img{
+    height: 100px;
+}
+
+.btn{
+    background-color: rgb(179, 0, 0);
+    color: white;
+    border-radius: 2px;
+    border: none;
+    height: 40px;
+
+}
+
+.inicio{
+   
+    background-image: url(Back2.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 600px;
+}
+
+article{
+    
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-direction: column;
+    padding-top: 300px;
+    padding-bottom: 10px;
+}
+
+.botones{
+    display: flex;
+    justify-content: start;
+    align-items: flex-start;
+    flex-direction: row;
+    width: 200px;
+    height: 100px;
+    border: none;
+    border-radius: 2px;
+}
+
+.botonesbtnin{
+    background-color: rgb(179, 0, 0);
+    color: white;
+}
+
+.botonesbtnpor{
+    background-color: rgb(196, 196, 196);
+    color: rgb(12, 12, 12);
+}
+
+main{
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-direction: column;
+    padding-left: 50px;
+    padding-top: 100px;
+}
+
+.info{
+    padding-top: 120px;
+    padding-bottom: 120px;
+    padding-right: 30%;
+    color: black;
+}
+
+.gris{
+    color: #1d1d1d;
+}
+
+.servicios{
+    background-image: url(OSIETK0.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 800px;
+    color: white;
+}
+
+.contenedores{
+    display: flex;
+    justify-content: center;
+    width: 600px;
+    columns: 2 300px; 
+    column-width: 300px;        
+    column-gap: 100px;
+    column-rule-style: none;
+    height: 450px;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(236, 236, 236);
+    color: black;
+}
+
+pulse{
+    background-color: yellow;
+}
+
+.ampli{
+    background-color: red;
+
+}
