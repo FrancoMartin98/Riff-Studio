@@ -11,31 +11,30 @@
    <header>
     <img src="logo2.png">
     <nav>
-        <a href="#">INICIO</a>
-        <a href="#">SERVICIOS</a>
-        <a href="#">PORTAFOLIO</a>
-        <a href="#">ESTUDIO</a>
-        <a href="#">CONTACTOS</a>
+        <a href="#inicio">INICIO</a>
+        <a href="#estudio">ESTUDIO</a>
+        <a href="#servicios">SERVICIOS</a>
+        <a href="#portafolio">PORTAFOLIO</a>
+        <a href="#equipo">EQUIPO</a>
+        <a href="#contacto">CONTACTOS</a>
    </nav>
     <button class="btn">INICIAR PROYECTO</button>
    </header>
  
-   <main class="inicio">
-    <div>
+   <main class="inicio" id="inicio">
+    <section class="txtin">
       <article class="art-inicio">
-        <h1>Diseño con ritmo propio</h1>
+        <h1>Diseño <span class="resaltado">con ritmo</span> propio</h1>
         <br>
         <h3>Cada marca tiene su ritmo propio<br>En Riiff Studio lo transformamos en identidad, estrategia y diseño que conecta.</h3>
       </article>
-        <div class="botones">
         <button class="btnin">Inciar Proyecto</button>
         <button class="btnpor">Ver portafolio</button>
-       </div>
-    </div>  
+    </section>
   </main>
-  <br>
+  <br class="spacio">
   
-<main class="minfo">
+<main class="minfo" id="estudio">
  <article class="info">
     <h2>En Riiff Studio creemos que cada marca tiene un ritmo único.</h2>
     <h2>Nuestro trabajo consiste en descubrirlo, potenciarlo y convertirlo en una identidad visual y estratégica que conecte con su público.</h2>
@@ -49,13 +48,16 @@
  </article>
 </main> 
 
-<main class="servicios">
-  <h2>SERVICIOS PRINCIPALES</h2>
-  <h4>En Riff desarrollamos dos programas principales de trabajo, pensando para diferentes etapas y necesidades de marca.</h4>
+<main class="servicios" id="servicios">
+  <div class="servititulo">
+   <h2>SERVICIOS PRINCIPALES</h2>
+   <br>
+   <h4>En Riff desarrollamos dos programas principales de trabajo, pensando para diferentes etapas y necesidades de marca.</h4>
+  </div>
   <section class="cartas">
     <article class="pulse">
       
-      <h2>RIFF PULSE</h2>
+      <h2 class="resaltado">RIFF <span>PULSE</span></h2>
       <h4>Activación y presencia de marca</h4>
       <p>Programa ideal para marcas que buscan mejorar su imagen visual y comenzar a posicionarse.</p>
 
@@ -67,7 +69,7 @@
         <li>Optimización estética de marca</li>
       </ul>
 
-      <h4>Beneficios</h4>
+      <h4><span class="resaltado">Beneficios</span></h4>
 
       <ul>
         <li>Presentacion profecional</li>
@@ -75,7 +77,7 @@
         <li>Identidad mas atractiva</li>
       </ul>
 
-      <h4>Incluye además:</h4>
+      <h4 class="resaltado">Incluye además:</h4>
 
        <ul>
         <li>Brief estrategico y analisis de marca</li>
@@ -88,9 +90,7 @@
       <h2>$350.000</h2>
       <p>Abarca todo el mes/2 reuniones presenciales al mes</p>
     </article>
-  </section>
 
-  <section class="cartas">
     <article class="amplify">
 
       <h2>RIFF AMPLIFY</h2>
@@ -127,37 +127,82 @@
 
     </article>
     </section>
-  <h4>SERVICIOS COMPLEMENTARIOS</h4>
-  <p>Soluciones creativas para cada proyecto</p>
-
+    <div class="servifin">
+     <h4>SERVICIOS COMPLEMENTARIOS</h4>
+     <p>Soluciones creativas para cada proyecto</p>
+    </div>
 </main>
 
+<div class="spacio"><br></div>
 
- <br>
-  
-  <main>
-    <h2>Portafolio</h2>
-    <h4>Proyectos que hablan por sí mismos<br>
+  <main class="portafolio" id="portafolio">
+    <section class="servititulo">
+      <h2>PORTAFOLIO</h2>
+      <h4>Proyectos que hablan por si mismo</h4>
+      <br>
+      <h4>Explora algunos de los proyectos desarrollados en Riiff Studio para distintas marcas y sectores.
+Cada trabajo refleja nuestro enfoque estratégico y creativo.
+      </h4>
+    </section> 
 
-Explora algunos de los proyectos desarrollados en Riiff Studio para distintas marcas y sectores.
-Cada trabajo refleja nuestro enfoque estratégico y creativo.</h4>
+    <section class="proyectos">
+      <article class="pys">Proyect 1</article>
+      <article class="pys">Proyect 2</article>
+      <article class="pys">Proyect 3</article>
+      <article class="pys">Proyect 4</article>
+      <article class="pys">Proyect 5</article>
+      <article class="pys">Proyect 6</article>
+    </section>
     
-    <box>1</box>
-    <box>2</box>
-    <box>3</box>
-    <box>4</box>
-    <box>5</box>
-    <box>6</box>
     <br>
     
-    <button>Boton</button>
+    <section class="boton-pys">
+      <button class="btn-vm">Ver mas</button>
+    </section>
+ 
   </main>
-  <br>
+ 
+<br>
+
+  <main class="equipo" id="equipo">
+    <section class="equititulo">
+      <h2>NUESTRO EQUIPO DE TRABAJO</h2>
+    </section>
+
+    <section class="team">
+      <article class="teamper">FRANCO</article>
+      <article class="teamper">CANDELA</article>
+    </section>
   
-  <main>
-    <h2>Contactos</h2><br>
-    <p>Hablemos sobre tu proyecto</p>
   </main>
   
+  <main id="contacto">
+    <section>
+      <h2>CONTACTO</h2><br>
+      <p>Hablemos sobre tu proyecto</p>
+    </section>
+
+    <section>
+      <h4>Ingrese sus datos de contacto</h4>
+    
+      <article>
+        <p>Nombre:</p>
+        <input placeholder="Juan">
+        <p>Apellido:</p>
+        <input type="text" placeholder="Perez">
+      </article>
+
+      <article>
+        <p>Mail:</p>
+        <input type="mail" placeholder="juan@mail.com">
+        <p>Telefono:</p>
+        <input type="number" placeholder="1122334455">
+      </article>
+
+      <button>ENVIAR</button>
+    </section>
+  </main>
+  
+  <script src="main.js"></script>
 </body>
 </html>
